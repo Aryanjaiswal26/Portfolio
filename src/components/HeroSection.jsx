@@ -2,12 +2,12 @@ import React from "react";
 import { TypeAnimation } from 'react-type-animation';
 import {motion} from 'framer-motion';
 import {fadeIn} from "../varients.js";
-import resume from '../assets/Aryan_Resume.png';
+import resume from '../assets/portfolio_resume.png';
 
 
 const HeroSection = () => {
 
-	const pdfUrl = '/Aryan_Resume.pdf';
+	const pdfUrl = '/Aryan_Jaiswal_Resume`.pdf';
 
     return (
 		<div

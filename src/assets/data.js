@@ -1,5 +1,5 @@
 import blog_banner from "./blog_banner.jpg";
-import medicare_banner from "./medicare_banner.png";
+import resume_bg2 from "./resume_bg2.webp";
 import movie_banner from './movie_banner.jpg';
 
 const navSection = [
@@ -46,6 +46,14 @@ const education = [
 ];
 
 const projectDetails = [
+	
+	{
+		name: 'Resume Builder & Analyzer',
+info: "Designed and developed an AI-powered MERN application for resume generation and ATS-based analysis. Integrated Gemini API to provide intelligent feedback on resume structure, keywords, and content quality. Built scalable APIs and dynamic frontend for real-time resume creation and editing.",
+tech: ['React', 'Node', 'Express', 'MongoDB', 'Gemini API'],
+bgImage: resume_bg2,
+githubLink: 'https://github.com/Aryanjaiswal26/Resume-Builder-Analyzer.git'
+	},
 	{
 		name: "BLOGGING WEBSITE",
 		info: "A blogging platform built with MongoDB, Node, Express, React, and Tailwind,Users can explore blogs across various topics, comment, like, and reply on posts, as well as write and manage their own blogs with a modern text editor.",
@@ -59,13 +67,6 @@ const projectDetails = [
 		tech: ['MongoDB', 'EJS', 'Express', 'Node','Bootstrap'],
 		bgImage: movie_banner,
 		githubLink: 'https://github.com/Aryanjaiswal26/movie-ticket-booking.git'
-	},
-	{
-		name: 'MEDICARE',
-		info: "Medicare Online Pharmacy is a website to browse and buy medicines online. Users can sign up/login via email or Google, manage their profile, and track orders. Built with Bootstrap, Node.js, Express, EJS, and MongoDB, it offers a fast, secure, and user-friendly experience.",
-		tech: ['Bootstrap', 'Node', 'Express', 'EJS', 'MongoDB'],
-		bgImage: medicare_banner,
-		githubLink: 'https://github.com/Aryanjaiswal26/online-pharmacy.git'
 	}
 ];
 
